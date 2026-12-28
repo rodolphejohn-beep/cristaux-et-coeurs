@@ -1,0 +1,120 @@
+{
+  "variants": {
+    "facing=up": [
+      {
+        "model": "cristaux:block/cristal_rubis_bouquet"
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_geant"
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_eclats"
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_jumeaux"
+      }
+    ],
+    "facing=down": [
+      {
+        "model": "cristaux:block/cristal_rubis_bouquet",
+        "x": 180
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_geant",
+        "x": 180
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_eclats",
+        "x": 180
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_jumeaux",
+        "x": 180
+      }
+    ],
+    "facing=north": [
+      {
+        "model": "cristaux:block/cristal_rubis_bouquet",
+        "x": 90
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_geant",
+        "x": 90
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_eclats",
+        "x": 90
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_jumeaux",
+        "x": 90
+      }
+    ],
+    "facing=south": [
+      {
+        "model": "cristaux:block/cristal_rubis_bouquet",
+        "x": 90,
+        "y": 180
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_geant",
+        "x": 90,
+        "y": 180
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_eclats",
+        "x": 90,
+        "y": 180
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_jumeaux",
+        "x": 90,
+        "y": 180
+      }
+    ],
+    "facing=east": [
+      {
+        "model": "cristaux:block/cristal_rubis_bouquet",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_geant",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_eclats",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_jumeaux",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "facing=west": [
+      {
+        "model": "cristaux:block/cristal_rubis_bouquet",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_geant",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_eclats",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "cristaux:block/cristal_rubis_jumeaux",
+        "x": 90,
+        "y": 270
+      }
+    ]
+  }
+}

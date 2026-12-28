@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "neoforge:obj",
+  "model": "cristaux:models/block/eclats.obj",
+  "flip_v": true,
+  "emissive_ambient": true,
+  "shade_quads": false,
+  "textures": {
+    "crystal": "cristaux:block/cristal_ambre",
+    "particle": "cristaux:block/cristal_ambre"
+  }
+}
